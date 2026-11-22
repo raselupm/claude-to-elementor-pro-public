@@ -1,0 +1,13 @@
+# Progress log
+
+Newest entry last. Format:
+
+```
+## YYYY-MM-DD — <Phase / page> complete
+- Built: …
+- IDs: pages …, templates …, media …, menus …, global classes/variables …
+- Decisions / deviations: …
+- TODO before launch: …
+```
+
+<!-- entries below -->
