@@ -56,3 +56,7 @@ For every new project, copy these files into the WordPress root of the local sit
 ## Keep the starter clean
 - Never commit credentials (app passwords, auth headers). MCP servers are added in Claude Code's local scope, outside the repo.
 - Improvements to rules/process/gotchas found on a project → copy them back into this starter.
+
+## Contributing
+
+Pull requests are welcome! If you've improved the rules, process, or gotchas on a real build — or fixed a bug in the docs — open a PR. For bigger changes, open an issue first to discuss the idea. Please keep project-specific values and credentials out of your PR.
